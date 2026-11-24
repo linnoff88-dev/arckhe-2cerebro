@@ -4,17 +4,17 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-**2cerebro** is a specification and documentation repository for an LLM-powered knowledge management system ("Second Brain"). It contains architectural documentation and prompt templates written in Portuguese-Brazilian. There is no build/compile/test pipeline — this is a pure Markdown documentation project.
+**2cerebro** is a specification and documentation repository for an LLM-powered knowledge management system ("Second Brain"). It contains architectural documentation and prompt templates written in Portuguese-Brazilian. There is no build/compile/test pipeline â€” this is a pure Markdown documentation project.
 
 ## Repository Structure
 
 ```
 2cerebro/
-└── doc/
-    ├── karpathy_llm_kb.md      # Core architecture concept (3-layer LLM wiki)
-    ├── second_brain_llm.md     # Full system overview with Claude Code integration
-    ├── prompt_wiki_llm.md      # Ready-to-use implementation prompts (PT-BR, 2 versions)
-    └── inema_llm_wiki.md       # Simplified course-format summary + base prompts
+â””â”€â”€ doc/
+    â”œâ”€â”€ karpathy_llm_kb.md      # Core architecture concept (3-layer LLM wiki)
+    â”œâ”€â”€ second_brain_llm.md     # Full system overview with Claude Code integration
+    â”œâ”€â”€ prompt_wiki_llm.md      # Ready-to-use implementation prompts (PT-BR, 2 versions)
+    â””â”€â”€ ARCKHÉ_llm_wiki.md       # Simplified course-format summary + base prompts
 ```
 
 ## Architecture: The LLM Wiki System
@@ -22,18 +22,18 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 The documentation describes a **three-layer knowledge architecture** where the LLM acts as a "librarian + compiler" rather than a retrieval engine:
 
 ```
-Raw Sources (immutable) → LLM Compiler → Persistent Wiki (Markdown)
+Raw Sources (immutable) â†’ LLM Compiler â†’ Persistent Wiki (Markdown)
 ```
 
 **Three core layers:**
-- `raw/` — Original source documents, never modified
-- `wiki/` — LLM-compiled knowledge pages (summaries, concepts, entities, comparisons)
-- Schema files — `CLAUDE.md` (rules), `index.md` (navigation catalog), `log.md` (history)
+- `raw/` â€” Original source documents, never modified
+- `wiki/` â€” LLM-compiled knowledge pages (summaries, concepts, entities, comparisons)
+- Schema files â€” `CLAUDE.md` (rules), `index.md` (navigation catalog), `log.md` (history)
 
 **Three core operations:**
-- **Ingest** — LLM reads raw source → generates wiki pages → updates `index.md` and `log.md`
-- **Query** — LLM reads `index.md` → finds relevant pages → synthesizes response
-- **Lint** — LLM audits for contradictions, orphaned pages, and missing links
+- **Ingest** â€” LLM reads raw source â†’ generates wiki pages â†’ updates `index.md` and `log.md`
+- **Query** â€” LLM reads `index.md` â†’ finds relevant pages â†’ synthesizes response
+- **Lint** â€” LLM audits for contradictions, orphaned pages, and missing links
 
 This contrasts with RAG: instead of embedding and searching at query time, knowledge is pre-compiled into structured Markdown, reducing token usage by ~95% per query.
 

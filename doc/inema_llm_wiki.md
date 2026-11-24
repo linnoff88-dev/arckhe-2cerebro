@@ -1,17 +1,17 @@
-# LLM Wiki / Second Brain (Resumo INEMA)
+# LLM Wiki / Second Brain (Resumo ARCKHÉ)
 
-## Por que isso é importante?
+## Por que isso Ã© importante?
 
-- Chats de IA são efêmeros — o conhecimento se perde
-- Esse método faz o conhecimento acumular como juros
-- A IA passa a agir como um “colega” que lembra de tudo
+- Chats de IA sÃ£o efÃªmeros â€” o conhecimento se perde
+- Esse mÃ©todo faz o conhecimento acumular como juros
+- A IA passa a agir como um â€œcolegaâ€ que lembra de tudo
 
 ---
 
 ## Simplicidade do Sistema
 
 - Funciona em escala pessoal
-- Não precisa de:
+- NÃ£o precisa de:
   - banco vetorial
   - embeddings
   - RAG complexo
@@ -27,22 +27,22 @@
 
 ```
 my-wiki/
-├── raw/        → conteúdo bruto (somente leitura)
-├── wiki/       → conteúdo organizado pelo LLM
-│   ├── index.md
-│   ├── log.md
-│   ├── *.md
-└── CLAUDE.md   → regras do sistema
+â”œâ”€â”€ raw/        â†’ conteÃºdo bruto (somente leitura)
+â”œâ”€â”€ wiki/       â†’ conteÃºdo organizado pelo LLM
+â”‚   â”œâ”€â”€ index.md
+â”‚   â”œâ”€â”€ log.md
+â”‚   â”œâ”€â”€ *.md
+â””â”€â”€ CLAUDE.md   â†’ regras do sistema
 ```
 
 ---
 
-## Benefícios
+## BenefÃ­cios
 
 - Economia de tokens (~95% em alguns casos)
-- Transformação de dados dispersos em conhecimento estruturado
-- Foco em “arquivos de ideia” em vez de código
-- Integração natural com agentes
+- TransformaÃ§Ã£o de dados dispersos em conhecimento estruturado
+- Foco em â€œarquivos de ideiaâ€ em vez de cÃ³digo
+- IntegraÃ§Ã£o natural com agentes
 
 ---
 
@@ -63,43 +63,43 @@ my-wiki/
 
 ## Fluxo de Uso
 
-### Ingestão
+### IngestÃ£o
 
-1. Adicionar conteúdo em `raw`
-2. Pedir ao LLM: “ingest this source”
+1. Adicionar conteÃºdo em `raw`
+2. Pedir ao LLM: â€œingest this sourceâ€
 3. O LLM:
-   - lê
+   - lÃª
    - organiza
-   - cria páginas
+   - cria pÃ¡ginas
    - conecta
    - atualiza index e log
 
 ---
 
-### Iteração
+### IteraÃ§Ã£o
 
-- Continuar adicionando conteúdo
-- Repetir ingestão
+- Continuar adicionando conteÃºdo
+- Repetir ingestÃ£o
 - Sistema melhora continuamente
 
 ---
 
 ## Web Clipper
 
-### Função
+### FunÃ§Ã£o
 
-Capturar conteúdo direto da internet para `raw`
+Capturar conteÃºdo direto da internet para `raw`
 
-### Benefícios
+### BenefÃ­cios
 
 - evita copiar e colar
 - acelera o fluxo
-- mantém padrão limpo
+- mantÃ©m padrÃ£o limpo
 
 ### Fluxo
 
-1. Abrir página
-2. Clicar na extensão
+1. Abrir pÃ¡gina
+2. Clicar na extensÃ£o
 3. Enviar para `raw`
 4. LLM processa
 
@@ -108,7 +108,7 @@ Capturar conteúdo direto da internet para `raw`
 ## Ideia Central
 
 ```
-raw → processamento LLM → wiki organizada
+raw â†’ processamento LLM â†’ wiki organizada
 ```
 
 ---
@@ -129,4 +129,4 @@ You are now my LLM Wiki agent. Implement this exact idea file as my complete sec
 
 ## Prompt Base (PT-BR)
 
-Agora você é meu agente de Wiki com LLM. Implemente exatamente este arquivo de ideia como meu segundo cérebro completo. Me guie passo a passo: crie o arquivo de esquema CLAUDE.md com todas as regras, configure index.md e log.md, defina convenções de pastas e me mostre o primeiro exemplo de ingestão. A partir de agora, toda interação segue esse esquema.
+Agora vocÃª Ã© meu agente de Wiki com LLM. Implemente exatamente este arquivo de ideia como meu segundo cÃ©rebro completo. Me guie passo a passo: crie o arquivo de esquema CLAUDE.md com todas as regras, configure index.md e log.md, defina convenÃ§Ãµes de pastas e me mostre o primeiro exemplo de ingestÃ£o. A partir de agora, toda interaÃ§Ã£o segue esse esquema.
