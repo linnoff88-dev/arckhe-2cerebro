@@ -1,17 +1,17 @@
-# LLM Wiki / Second Brain (Resumo ARCKHÉ)
+# LLM Wiki / Second Brain (Resumo ARCKHê)
 
-## Por que isso Ã© importante?
+## Por que isso êÂ© importante?
 
-- Chats de IA sÃ£o efÃªmeros â€” o conhecimento se perde
-- Esse mÃ©todo faz o conhecimento acumular como juros
-- A IA passa a agir como um â€œcolegaâ€ que lembra de tudo
+- Chats de IA sêÂ£o efêÂªmeros ê¢â¬â o conhecimento se perde
+- Esse mêÂ©todo faz o conhecimento acumular como juros
+- A IA passa a agir como um ê¢â¬Åcolegaê¢â¬Â que lembra de tudo
 
 ---
 
 ## Simplicidade do Sistema
 
 - Funciona em escala pessoal
-- NÃ£o precisa de:
+- NêÂ£o precisa de:
   - banco vetorial
   - embeddings
   - RAG complexo
@@ -27,22 +27,22 @@
 
 ```
 my-wiki/
-â”œâ”€â”€ raw/        â†’ conteÃºdo bruto (somente leitura)
-â”œâ”€â”€ wiki/       â†’ conteÃºdo organizado pelo LLM
-â”‚   â”œâ”€â”€ index.md
-â”‚   â”œâ”€â”€ log.md
-â”‚   â”œâ”€â”€ *.md
-â””â”€â”€ CLAUDE.md   â†’ regras do sistema
+ê¢âÅê¢ââ¬ê¢ââ¬ raw/        ê¢â â conteêÂºdo bruto (somente leitura)
+ê¢âÅê¢ââ¬ê¢ââ¬ wiki/       ê¢â â conteêÂºdo organizado pelo LLM
+ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ index.md
+ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ log.md
+ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ *.md
+ê¢ââê¢ââ¬ê¢ââ¬ CLAUDE.md   ê¢â â regras do sistema
 ```
 
 ---
 
-## BenefÃ­cios
+## BenefêÂ­cios
 
 - Economia de tokens (~95% em alguns casos)
-- TransformaÃ§Ã£o de dados dispersos em conhecimento estruturado
-- Foco em â€œarquivos de ideiaâ€ em vez de cÃ³digo
-- IntegraÃ§Ã£o natural com agentes
+- TransformaêÂ§êÂ£o de dados dispersos em conhecimento estruturado
+- Foco em ê¢â¬Åarquivos de ideiaê¢â¬Â em vez de cêÂ³digo
+- IntegraêÂ§êÂ£o natural com agentes
 
 ---
 
@@ -63,43 +63,43 @@ my-wiki/
 
 ## Fluxo de Uso
 
-### IngestÃ£o
+### IngestêÂ£o
 
-1. Adicionar conteÃºdo em `raw`
-2. Pedir ao LLM: â€œingest this sourceâ€
+1. Adicionar conteêÂºdo em `raw`
+2. Pedir ao LLM: ê¢â¬Åingest this sourceê¢â¬Â
 3. O LLM:
-   - lÃª
+   - lêÂª
    - organiza
-   - cria pÃ¡ginas
+   - cria pêÂ¡ginas
    - conecta
    - atualiza index e log
 
 ---
 
-### IteraÃ§Ã£o
+### IteraêÂ§êÂ£o
 
-- Continuar adicionando conteÃºdo
-- Repetir ingestÃ£o
+- Continuar adicionando conteêÂºdo
+- Repetir ingestêÂ£o
 - Sistema melhora continuamente
 
 ---
 
 ## Web Clipper
 
-### FunÃ§Ã£o
+### FunêÂ§êÂ£o
 
-Capturar conteÃºdo direto da internet para `raw`
+Capturar conteêÂºdo direto da internet para `raw`
 
-### BenefÃ­cios
+### BenefêÂ­cios
 
 - evita copiar e colar
 - acelera o fluxo
-- mantÃ©m padrÃ£o limpo
+- mantêÂ©m padrêÂ£o limpo
 
 ### Fluxo
 
-1. Abrir pÃ¡gina
-2. Clicar na extensÃ£o
+1. Abrir pêÂ¡gina
+2. Clicar na extensêÂ£o
 3. Enviar para `raw`
 4. LLM processa
 
@@ -108,7 +108,7 @@ Capturar conteÃºdo direto da internet para `raw`
 ## Ideia Central
 
 ```
-raw â†’ processamento LLM â†’ wiki organizada
+raw ê¢â â processamento LLM ê¢â â wiki organizada
 ```
 
 ---
@@ -129,4 +129,4 @@ You are now my LLM Wiki agent. Implement this exact idea file as my complete sec
 
 ## Prompt Base (PT-BR)
 
-Agora vocÃª Ã© meu agente de Wiki com LLM. Implemente exatamente este arquivo de ideia como meu segundo cÃ©rebro completo. Me guie passo a passo: crie o arquivo de esquema CLAUDE.md com todas as regras, configure index.md e log.md, defina convenÃ§Ãµes de pastas e me mostre o primeiro exemplo de ingestÃ£o. A partir de agora, toda interaÃ§Ã£o segue esse esquema.
+Agora vocêÂª êÂ© meu agente de Wiki com LLM. Implemente exatamente este arquivo de ideia como meu segundo cêÂ©rebro completo. Me guie passo a passo: crie o arquivo de esquema CLAUDE.md com todas as regras, configure index.md e log.md, defina convenêÂ§êÂµes de pastas e me mostre o primeiro exemplo de ingestêÂ£o. A partir de agora, toda interaêÂ§êÂ£o segue esse esquema.

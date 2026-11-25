@@ -6,7 +6,7 @@ Ao invés de usar RAG tradicional (buscar trechos de documentos a cada pergunta)
 
 > O LLM constrói e mantém uma wiki persistente.
 
-- O conhecimento **não é reconstruído toda vez**
+- O conhecimento **nêo é reconstruído toda vez**
 - Ele é **compilado, organizado e atualizado continuamente**
 - A base cresce e melhora com o tempo
 
@@ -16,7 +16,7 @@ Ao invés de usar RAG tradicional (buscar trechos de documentos a cada pergunta)
 
 ### RAG tradicional
 - Busca dados brutos a cada query
-- Não acumula conhecimento
+- Nêo acumula conhecimento
 - Sempre “reaprende” do zero
 
 ### LLM Wiki (proposta)
@@ -66,7 +66,7 @@ Características:
   - Comparações
   - Sínteses
 
-Função:
+Funçêo:
 - É a **base de conhecimento real**
 - O LLM escreve e mantém tudo
 
@@ -82,14 +82,14 @@ Define:
 - Convenções
 - Fluxos de trabalho
 
-Função:
+Funçêo:
 - Transformar o LLM em um **agente disciplinado**
 
 ---
 
 ## Operações do Sistema
 
-### 1. Ingest (ingestão)
+### 1. Ingest (ingestêo)
 
 Fluxo:
 1. Adiciona novo documento no raw/
@@ -125,13 +125,13 @@ Importante:
 
 ---
 
-### 3. Lint (manutenção)
+### 3. Lint (manutençêo)
 
 O LLM faz auditorias:
 
 - Detecta contradições
 - Identifica dados desatualizados
-- Encontra páginas órfãs
+- Encontra páginas órfês
 - Sugere novas conexões
 - Identifica lacunas de conhecimento
 
@@ -144,9 +144,9 @@ O LLM faz auditorias:
 - Contém:
   - links
   - resumos curtos
-  - organização por categoria
+  - organizaçêo por categoria
 
-Função:
+Funçêo:
 - Ponto inicial para queries
 
 ---
@@ -159,14 +159,14 @@ Registra:
 - queries
 - manutenções
 
-Função:
-- Linha do tempo da evolução do conhecimento
+Funçêo:
+- Linha do tempo da evoluçêo do conhecimento
 
 ---
 
 ## Propriedades do Sistema
 
-- Persistente (não perde contexto)
+- Persistente (nêo perde contexto)
 - Incremental (cresce com o tempo)
 - Auditável (Markdown legível)
 - Interligado (grafo de conhecimento)
@@ -187,8 +187,8 @@ Função:
 
 > O conhecimento vira um artefato compilado.
 
-- Não é só consulta
-- É construção contínua
+- Nêo é só consulta
+- É construçêo contínua
 
 ---
 
@@ -205,7 +205,7 @@ Função:
 
 ## Loop de Crescimento
 
-1. Adiciona informação
+1. Adiciona informaçêo
 2. LLM compila
 3. Usuário pergunta
 4. Resposta vira conhecimento
@@ -221,7 +221,7 @@ Função:
 
 ---
 
-## Conclusão
+## Conclusêo
 
 Esse modelo transforma o LLM de um chatbot stateless em:
 
