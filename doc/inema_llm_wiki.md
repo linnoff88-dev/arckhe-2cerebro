@@ -1,4 +1,4 @@
-# LLM Wiki / Second Brain (Resumo ARCKHê)
+# LLM Wiki / Second Brain (Resumo ARCKHÉ)
 
 ## Por que isso êÂ© importante?
 
