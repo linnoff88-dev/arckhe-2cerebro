@@ -9,7 +9,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## Repository Structure
 
 ```
-2cerebro/
+arckhe-2cerebro/
 â””â”€â”€ doc/
     â”œâ”€â”€ karpathy_llm_kb.md      # Core architecture concept (3-layer LLM wiki)
     â”œâ”€â”€ second_brain_llm.md     # Full system overview with Claude Code integration
