@@ -6,7 +6,7 @@ Ao invés de usar RAG tradicional (buscar trechos de documentos a cada pergunta)
 
 > O LLM constrói e mantém uma wiki persistente.
 
-- O conhecimento **nêo é reconstruído toda vez**
+- O conhecimento **não é reconstruído toda vez**
 - Ele é **compilado, organizado e atualizado continuamente**
 - A base cresce e melhora com o tempo
 
@@ -16,7 +16,7 @@ Ao invés de usar RAG tradicional (buscar trechos de documentos a cada pergunta)
 
 ### RAG tradicional
 - Busca dados brutos a cada query
-- Nêo acumula conhecimento
+- Não acumula conhecimento
 - Sempre “reaprende” do zero
 
 ### LLM Wiki (proposta)
@@ -66,7 +66,7 @@ Características:
   - Comparações
   - Sínteses
 
-Funçêo:
+Função:
 - É a **base de conhecimento real**
 - O LLM escreve e mantém tudo
 
@@ -82,14 +82,14 @@ Define:
 - Convenções
 - Fluxos de trabalho
 
-Funçêo:
+Função:
 - Transformar o LLM em um **agente disciplinado**
 
 ---
 
 ## Operações do Sistema
 
-### 1. Ingest (ingestêo)
+### 1. Ingest (ingestão)
 
 Fluxo:
 1. Adiciona novo documento no raw/
@@ -125,7 +125,7 @@ Importante:
 
 ---
 
-### 3. Lint (manutençêo)
+### 3. Lint (manutenção)
 
 O LLM faz auditorias:
 
@@ -144,9 +144,9 @@ O LLM faz auditorias:
 - Contém:
   - links
   - resumos curtos
-  - organizaçêo por categoria
+  - organização por categoria
 
-Funçêo:
+Função:
 - Ponto inicial para queries
 
 ---
@@ -159,14 +159,14 @@ Registra:
 - queries
 - manutenções
 
-Funçêo:
-- Linha do tempo da evoluçêo do conhecimento
+Função:
+- Linha do tempo da evolução do conhecimento
 
 ---
 
 ## Propriedades do Sistema
 
-- Persistente (nêo perde contexto)
+- Persistente (não perde contexto)
 - Incremental (cresce com o tempo)
 - Auditável (Markdown legível)
 - Interligado (grafo de conhecimento)
@@ -187,8 +187,8 @@ Funçêo:
 
 > O conhecimento vira um artefato compilado.
 
-- Nêo é só consulta
-- É construçêo contínua
+- Não é só consulta
+- É construção contínua
 
 ---
 
@@ -205,7 +205,7 @@ Funçêo:
 
 ## Loop de Crescimento
 
-1. Adiciona informaçêo
+1. Adiciona informação
 2. LLM compila
 3. Usuário pergunta
 4. Resposta vira conhecimento
@@ -221,7 +221,7 @@ Funçêo:
 
 ---
 
-## Conclusêo
+## Conclusão
 
 Esse modelo transforma o LLM de um chatbot stateless em:
 

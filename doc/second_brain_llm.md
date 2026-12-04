@@ -1,6 +1,6 @@
 # LLM Knowledge Bases e “Second Brain” com IA
 
-## Visêo Geral
+## Visão Geral
 O conceito apresentado gira em torno de usar modelos de linguagem (LLMs) para construir uma base de conhecimento pessoal (um “second brain”). A ideia é transformar informações brutas em um sistema estruturado e interconectado que pode ser consultado por agentes de IA.
 
 ---
@@ -23,19 +23,19 @@ A estrutura funciona de forma semelhante a um compilador de código:
 ### 3. Saída (Wiki)
 - Base de conhecimento estruturada
 - Conteúdo interligado (backlinks)
-- Navegaçêo via grafo (ex: Obsidian Graph View)
+- Navegação via grafo (ex: Obsidian Graph View)
 
-### 4. Validaçêo (Health Checks)
+### 4. Validação (Health Checks)
 - Detecta:
   - Dados desatualizados
   - Links quebrados
-  - Lacunas de informaçêo
+  - Lacunas de informação
 - Mantém integridade do sistema
 
-### 5. Execuçêo (Query)
+### 5. Execução (Query)
 - Agente consulta a base
 - Usa um arquivo de índice (`index`) como ponto de partida
-- Nêo depende necessariamente de RAG ou banco vetorial
+- Não depende necessariamente de RAG ou banco vetorial
 
 ---
 
@@ -55,7 +55,7 @@ A estrutura funciona de forma semelhante a um compilador de código:
 
 ### Fluxo de Dados
 
-1. Dados sêo coletados (ex: web clipper)
+1. Dados são coletados (ex: web clipper)
 2. Armazenados como Markdown bruto
 3. LLM transforma em conhecimento estruturado
 4. Conteúdo é interligado
@@ -64,17 +64,17 @@ A estrutura funciona de forma semelhante a um compilador de código:
 
 ---
 
-## Versêo com Memória Interna (Claude Code)
+## Versão com Memória Interna (Claude Code)
 
-Uma evoluçêo do sistema usa **dados internos (logs de interaçêo)** em vez de dados externos.
+Uma evolução do sistema usa **dados internos (logs de interação)** em vez de dados externos.
 
 ### Como funciona:
 
-- Cada sessêo gera logs automáticos
+- Cada sessão gera logs automáticos
 - Hooks capturam interações:
-  - Início da sessêo
-  - Fim da sessêo
-  - Compactaçêo de memória
+  - Início da sessão
+  - Fim da sessão
+  - Compactação de memória
 
 ### Hooks principais:
 
@@ -96,14 +96,14 @@ Uma evoluçêo do sistema usa **dados internos (logs de interaçêo)** em vez de
 
 ## Estrutura de Logs
 
-Cada sessêo gera:
+Cada sessão gera:
 
 - Decisões tomadas
 - Lições aprendidas
 - Ações futuras
 - Contexto técnico
 
-Esses dados sêo posteriormente promovidos para a base principal (wiki).
+Esses dados são posteriormente promovidos para a base principal (wiki).
 
 ---
 
@@ -111,7 +111,7 @@ Esses dados sêo posteriormente promovidos para a base principal (wiki).
 
 - Memória evolutiva do projeto
 - Respostas mais rápidas e precisas
-- Reduçêo de análise manual de código
+- Redução de análise manual de código
 - Aprendizado contínuo do agente
 - Sistema auto-organizado
 
@@ -129,13 +129,13 @@ Esses dados sêo posteriormente promovidos para a base principal (wiki).
 
 ## Diferencial
 
-- Nêo depende de RAG complexo
+- Não depende de RAG complexo
 - Usa Markdown como base
-- Navegaçêo via estrutura e índice
+- Navegação via estrutura e índice
 - Simples, escalável e eficiente
 
 ---
 
-## Conclusêo
+## Conclusão
 
 Esse modelo transforma interações e dados em um sistema vivo de conhecimento, permitindo que agentes de IA se tornem progressivamente mais inteligentes e úteis dentro de um projeto ou contexto específico.
