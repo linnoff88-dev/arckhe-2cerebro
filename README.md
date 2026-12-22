@@ -1,23 +1,25 @@
-[![arckhe-2cerebro — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-2cerebro/)
-
 # arckhe-2cerebro — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-2cerebro](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-2cerebro/guia/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-2cerebro/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-2cerebro/guia/](https://linnoff88-dev.github.io/arckhe-2cerebro/guia/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `curso/` | Conteúdo publicado |
-| `doc/` | Conteúdo publicado |
+- `CLAUDE.md`
+- `curso`
+- `doc`
+- `guia`
+- `index.html`
 
-## Navegação
+## Na mesma família (N6)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-2cerebro/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-2cerebro)
+Outros projetos do núcleo **N6** — Agentes / Agentic OS (Jarvis, INTELECTO, OpenPCBot, segundo cérebro):
+
+- [loop-r-eng-execucao-longa](https://linnoff88-dev.github.io/arckhe-loop-r-eng-execucao-longa/)
+- [agentes-do-zero](https://linnoff88-dev.github.io/arckhe-agentes-do-zero/)
+- [trabalho-chato-agente](https://linnoff88-dev.github.io/arckhe-trabalho-chato-agente/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-2cerebro](https://github.com/linnoff88-dev/arckhe-2cerebro)
+ARCKHÉ AI · [arckhe-2cerebro](https://github.com/linnoff88-dev/arckhe-2cerebro)
